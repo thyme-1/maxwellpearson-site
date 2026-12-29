@@ -246,7 +246,7 @@ export async function createScene(canvas, { still, full }) {
     light.set(ease.x * 0.95 - 0.12, ease.y * 0.8 + 0.3, 0.62).normalize();
 
     u.uNight.value = now.night;
-    sky.uniforms.uCam.value.set(now.x + ease.x * 0.25, now.y + ease.y * 0.2, now.h);
+    sky.uniforms.uCam.value.set(now.x + ease.x * 0.25, Math.min(now.y, 1.1) + ease.y * 0.2, now.h);
     haloMat.uniforms.uGrow.value = now.halo * intro;
     statueMat.uniforms.uGold.value = now.gold * intro;
     statueMat.uniforms.uEyes.value = now.eyes * (0.9 + 0.1 * Math.sin(clock * 1.7));
