@@ -1,0 +1,15 @@
+{
+  "name": "maxwellpearson-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "rm -rf js && esbuild src/main.js --bundle --splitting --chunk-names=[name]-[hash] --format=esm --target=es2022 --outdir=js --minify && node tools/stamp.mjs",
+    "dev": "esbuild src/main.js --bundle --splitting --chunk-names=[name]-[hash] --format=esm --target=es2022 --outdir=js --watch --servedir=."
+  },
+  "dependencies": {
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  }
+}

@@ -1,10 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="MP monogram">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
   <defs>
-    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#8b5cf6"/>
-      <stop offset="1" stop-color="#22d3ee"/>
-    </linearGradient>
+    <linearGradient id="g" x1="0" y1="0" x2="0.7" y2="1"><stop offset="0" stop-color="#ffe9ae"/><stop offset=".45" stop-color="#d79d32"/><stop offset="1" stop-color="#6d430a"/></linearGradient>
   </defs>
-  <rect width="64" height="64" rx="14" fill="#0b0f19"/>
-  <path d="M16 46V18h8l8 14 8-14h8v28h-8V31l-8 13-8-13v15h-8z" fill="url(#g)"/>
+  <rect width="64" height="64" rx="14" fill="#150c03"/>
+  <g stroke="url(#g)" stroke-width="3" stroke-linecap="round" fill="none">
+    <path d="M32 11.01V5M21.2 14l-3-5.2M42.8 14l3-5.2M13.4 22l-5.2-3M50.6 22l5.2-3M10.5 33h-5M53.5 33h5"/>
+  </g>
+  <path fill="url(#g)" d="M32 15c-9 0-14 8-15.500 19-1 8-4.500 14-8.500 22h48c-4-8-7.500-14-8.500-22C46 23 41 15 32 15Z"/>
+  <path fill="#150c03" d="M32 23c-6 0-9 5-9 12 0 8 5 15 9 15s9-7 9-15c0-7-3-12-9-12Z"/>
+  <path stroke="#ffe9ae" stroke-width="2.600" stroke-linecap="round" d="M26 36.500l4 1M38 36.500l-4 1"/>
 </svg>

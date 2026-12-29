@@ -3,197 +3,106 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Maxwell Pearson — Creative Technologist</title>
-    <meta
-      name="description"
-      content="Maxwell Pearson — creative technologist. Experiments, interfaces, and playful engineering."
-    />
-    <meta name="robots" content="index,follow" />
-    <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml" />
-    <link rel="stylesheet" href="./css/styles.css" />
-
-    <!-- Open Graph (nice previews when shared) -->
-    <meta property="og:title" content="Maxwell Pearson — Creative Technologist" />
-    <meta
-      property="og:description"
-      content="Experiments, interfaces, and playful engineering. Projects and notes by Maxwell Pearson."
-    />
+    <title>Maxwell Pearson, website designer and developer</title>
+    <meta name="description" content="Maxwell Pearson designs and builds websites that react when you touch them. See the work and get in touch." />
+    <meta name="theme-color" content="#f7f6f2" />
+    <link rel="canonical" href="https://maxwellpearson.com/" />
+    <link rel="icon" href="assets/favicon.svg?v=f47d1465" type="image/svg+xml" />
+    <link rel="preload" href="assets/fonts/grenze-gotisch-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="css/styles.css?v=a068f133" />
+    <link rel="modulepreload" href="js/main.js?v=9825be66" />
+    <meta property="og:title" content="Maxwell Pearson" />
+    <meta property="og:description" content="Websites that react when you touch them." />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://maxwellpearson.com/" />
+    <meta property="og:image" content="https://maxwellpearson.com/assets/share.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
   </head>
-  <body>
-    <a class="skip-link" href="#main">Skip to content</a>
+  <body class="home">
+    <a class="skip" href="#main">Skip to content</a>
+    <canvas id="world" aria-hidden="true"></canvas>
 
-    <header class="site-header" role="banner">
-      <nav class="nav" aria-label="Primary">
-        <a class="brand" href="./">
-          <span class="mark" aria-hidden="true"></span>
-          <span>
-            <span class="name">Maxwell Pearson</span>
-            <span class="sub">creative technologist</span>
-          </span>
-        </a>
-
-        <div class="nav-links">
-          <a class="chip primary" href="./projects/">Projects</a>
-          <a class="chip" href="#about">About / Resume</a>
-          <a class="chip" href="https://github.com/thyme-1" rel="noreferrer">GitHub</a>
-          <a class="chip" href="mailto:mp13967@outlook.com">Contact</a>
-        </div>
+    <header class="top">
+      <nav aria-label="Main">
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
       </nav>
     </header>
 
     <main id="main" tabindex="-1">
-      <section class="section hero bleed">
-        <div class="container">
-          <div class="grid grid--hero">
-            <div class="fade-in">
-              <div class="kicker">Hello — I’m</div>
-              <h1>Maxwell Pearson</h1>
-              <p class="tagline">
-                I build weirdly delightful software: the kind that feels inevitable and a little
-                surprising.
-              </p>
-              <p class="bio">
-                I’m a creative technologist interested in playful interaction, thoughtful systems,
-                and making the “serious” parts of technology feel human. This site is a small hub for
-                experiments, prototypes, and projects as they evolve.
-              </p>
-
-              <div class="cta-row" role="group" aria-label="Quick links">
-                <a class="btn primary" href="./projects/">Explore projects</a>
-                <a class="btn" href="#about">About / Resume</a>
-                <a class="btn ghost" href="https://github.com/thyme-1" rel="noreferrer">GitHub</a>
-                <a class="btn ghost" href="mailto:mp13967@outlook.com">Contact</a>
-              </div>
-            </div>
-
-            <aside class="hero-card fade-in" aria-label="Now">
-              <div class="inner">
-                <h2>Currently</h2>
-                <p>Making things that look corporate, but behave like jokes.</p>
-
-                <div class="meta" aria-label="Highlights">
-                  <div class="row">
-                    <span class="label">Focus</span>
-                    <span class="value">Interfaces • Interaction • Prototyping</span>
-                  </div>
-                  <div class="row">
-                    <span class="label">Tools</span>
-                    <span class="value"><span aria-hidden="true">HTML/CSS/JS</span> + curiosity</span>
-                  </div>
-                  <div class="row">
-                    <span class="label">Next</span>
-                    <span class="value">More projects, fewer “coming soon” cards</span>
-                  </div>
-                </div>
-              </div>
-            </aside>
-          </div>
+      <section class="hero" data-look="hero">
+        <h1><span>Maxwell</span> <span>Pearson</span></h1>
+        <div class="hero-foot">
+          <p>I design and build websites that react when you touch them.</p>
+          <p class="aside">Online I’ve always gone by Golden. Touch the statue and you’ll see why.</p>
         </div>
       </section>
 
-      <div class="divider" aria-hidden="true"></div>
-
-      <section aria-labelledby="featured-title" class="section">
-        <div class="container">
-          <div class="section-title fade-in">
-            <h2 id="featured-title">Featured projects</h2>
-            <p>Small, intentional, a bit mischievous.</p>
-          </div>
-
-          <div class="grid grid--cards fade-in">
-            <a class="card" href="./projects/human-fund-2025/">
-              <div class="eyebrow">Interactive • Satire</div>
-              <h3>Human Fund 2025</h3>
-              <p>
-                Enter your name. Receive an overly-serious impact report for absurd corporate
-                philanthropy.
-              </p>
-              <span class="cta">Open project →</span>
-            </a>
-
-            <a class="card" href="./projects/" aria-disabled="true">
-              <div class="eyebrow">Coming soon</div>
-              <h3>Project Placeholder #1</h3>
-              <p>A future build that will definitely be real and not a clever excuse.</p>
-              <span class="cta">See all projects →</span>
-            </a>
-
-            <a class="card" href="./projects/" aria-disabled="true">
-              <div class="eyebrow">Coming soon</div>
-              <h3>Project Placeholder #2</h3>
-              <p>In the pipeline: something visual, something interactive, something surprising.</p>
-              <span class="cta">See all projects →</span>
-            </a>
-          </div>
+      <section class="said" data-look="face">
+        <div class="said-words">
+          <h2>I build weirdly delightful software.</h2>
+          <p>The kind that feels inevitable and a little surprising. I like taking the serious parts of technology and making them feel human.</p>
         </div>
       </section>
 
-      <section id="about" aria-labelledby="about-title" class="section bleed">
-        <div class="container">
-          <div class="section-title fade-in">
-            <h2 id="about-title">About</h2>
-            <p>A short note (resume page coming next).</p>
-          </div>
+      <section class="work" id="work" data-look="work" aria-labelledby="work-title">
+        <h2 id="work-title">Work</h2>
 
-          <div class="grid grid--about fade-in">
-            <article class="panel">
-              <h3>What I care about</h3>
-              <p class="bio" style="margin: 0 0 12px">
-                I like projects where constraints create personality: a strong concept, clean
-                execution, and a touch of humor. I’m happiest when the interface teaches you how to
-                use it without explaining itself.
-              </p>
-              <ul>
-                <li>Prototype-first thinking (ship the idea, then refine the edges)</li>
-                <li>Accessible by default (semantic HTML, keyboard support, readable type)</li>
-                <li>Performance-minded (static when possible, minimal JS when needed)</li>
-              </ul>
-            </article>
-
-            <aside class="panel" aria-label="Contact details">
-              <h3>Contact</h3>
-              <ul>
-                <li>
-                  Email:
-                  <a href="mailto:mp13967@outlook.com"><code>mp13967@outlook.com</code></a>
-                </li>
-                <li>
-                  GitHub:
-                  <a href="https://github.com/thyme-1" rel="noreferrer"><code>@thyme-1</code></a>
-                </li>
-                <li>
-                  Projects hub:
-                  <a href="./projects/"><code>/projects/</code></a>
-                </li>
-              </ul>
-            </aside>
+        <article class="project">
+          <a class="frame" data-frame href="https://www.heidilifecoaching.com" aria-label="Visit Hope with Heidi">
+            <img src="assets/work/hope-with-heidi.webp" width="1600" height="1000" alt="The Hope with Heidi home page: a pond at sunrise with a stream of butterflies crossing it" />
+          </a>
+          <div class="project-words">
+            <h3>Hope with Heidi</h3>
+            <p>A life coach’s website, built as a living garden pond. The water ripples, petals fall, and hundreds of butterflies gather into a heart above her clients’ letters.</p>
+            <a class="go" href="https://www.heidilifecoaching.com">Visit heidilifecoaching.com</a>
           </div>
+        </article>
+
+        <article class="project">
+          <a class="frame" data-frame href="projects/human-fund-2025/" aria-label="Open Human Fund 2025">
+            <img src="assets/work/human-fund-2025.webp" width="1600" height="1000" loading="lazy" alt="A Human Fund 2025 report: a dark corporate dashboard with a donation total and a bar chart" />
+          </a>
+          <div class="project-words">
+            <h3>Human Fund 2025</h3>
+            <p>A joke with a straight face. Type a first name and get a very serious impact report about corporate generosity that never happened.</p>
+            <a class="go" href="projects/human-fund-2025/">Generate a report</a>
+          </div>
+        </article>
+      </section>
+
+      <section class="about" id="about" data-look="chest" aria-labelledby="about-title">
+        <div class="about-words">
+          <h2 id="about-title">What I care about</h2>
+          <p>I like projects where constraints create personality: a strong concept, clean execution and a touch of humor. I’m happiest when an interface teaches you how to use it without explaining itself.</p>
+          <dl>
+            <div><dt>Prototype first</dt><dd>Ship the idea, then refine the edges.</dd></div>
+            <div><dt>Open to everyone</dt><dd>Keyboard support, readable type, and still versions for people who don’t want motion.</dd></div>
+            <div><dt>Quick to load</dt><dd>Words arrive first. The spectacle follows.</dd></div>
+          </dl>
         </div>
       </section>
 
-      <footer class="section" role="contentinfo">
-        <div class="container">
-          <div class="footer-row fade-in">
-            <div>
-              <span id="copyright">©</span> <span id="year">2025</span> Maxwell Pearson
-            </div>
-            <div class="social" aria-label="Social links">
-              <a href="./projects/" aria-label="Projects">Projects</a>
-              <a href="https://github.com/thyme-1" rel="noreferrer" aria-label="GitHub">GitHub</a>
-              <a href="mailto:mp13967@outlook.com" aria-label="Email">Email</a>
-            </div>
-          </div>
+      <div class="turn" data-look="turn" aria-hidden="true"></div>
+
+      <section class="contact" id="contact" data-look="ascend" aria-labelledby="contact-title">
+        <div class="contact-words">
+          <h2 id="contact-title">Have something worth gilding?</h2>
+          <a class="mail" href="mailto:mp13967@outlook.com">mp13967@outlook.com</a>
         </div>
-      </footer>
+        <footer>
+          <p>© <span id="year">2026</span> Maxwell Pearson</p>
+          <p class="made">The statue is AI-generated art, sculpted into 3D and relit live in your browser.</p>
+          <p class="foot-links">
+            <a href="https://github.com/thyme-1">GitHub</a>
+            <a href="projects/">All projects</a>
+            <button id="motion" type="button" hidden>Pause motion</button>
+          </p>
+        </footer>
+      </section>
     </main>
 
-    <script src="./js/main.js"></script>
-    <script>
-      // Tiny enhancement: keep copyright year current
-      document.getElementById("year").textContent = String(new Date().getFullYear());
-    </script>
+    <script type="module" src="js/main.js?v=9825be66"></script>
   </body>
 </html>
-
